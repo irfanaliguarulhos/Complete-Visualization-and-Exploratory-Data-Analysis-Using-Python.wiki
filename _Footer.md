@@ -18,14 +18,17 @@ let's get started!
 
 After importing our libraries, we named our dataset ‘df ’
 
-df = pd.read_csv('insurance.csv')
-3
+`df = pd.read_csv('insurance.csv')`
+
 # Get the first 3 rows of the dataset.
-df.head(3)
+
+`df.head(3)`
 0	19	female	27.90	0	yes	southwest	16884.9240
 1	18	male	33.77	1	no	southeast	1725.5523
 2	28	male	33.00	3	no	southeast	4449.4620
-df.info()
+
+
+`df.info()`
 <class 'pandas.core.frame.DataFrame'>
 RangeIndex: 1338 entries, 0 to 1337
 Data columns (total 7 columns):
